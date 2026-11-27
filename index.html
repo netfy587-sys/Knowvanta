@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowvanta – Critical Thinking and Information Literacy: How to Check Sources and Think Clearly</title>
+<meta name="description" content="Knowvanta is an educational guide to critical thinking: how to evaluate sources, spot common reasoning mistakes, read carefully, ask better questions and make well-informed judgements.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%8D%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bur:#7a1f3d;--bur2:#5c1730;--ivory:#faf6ee;--paper:#fff;--ink:#241c20;--mut:#6a5c63;--line:#e5dccf;--gold:#b8893a;--blush:#f3e6e9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;color:var(--ink);background:var(--ivory);line-height:1.82;font-size:18px}
+h1,h2,h3,nav,.btn,.kick,.q b,.cl i{font-family:'Gill Sans','Trebuchet MS','Segoe UI',Arial,sans-serif}
+a{color:var(--bur)}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 26px}
+header{background:var(--ivory);border-bottom:2px solid var(--ink);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:14px;padding-bottom:14px}
+.logo{font:800 26px 'Gill Sans','Trebuchet MS',Arial,sans-serif;color:var(--bur2);text-decoration:none;letter-spacing:.3px}
+.logo b{color:var(--gold)}
+nav a{color:var(--ink);text-decoration:none;margin-left:21px;font-size:14.5px;font-weight:600}
+nav a:hover{color:var(--bur)}
+.hero{background:var(--bur2);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;padding-top:80px;padding-bottom:80px}
+.kick{display:inline-block;color:#f0c97a;letter-spacing:2.4px;text-transform:uppercase;font-size:12.5px;margin-bottom:18px;font-weight:700;border-top:3px solid #f0c97a;padding-top:8px}
+h1{font-size:clamp(33px,4.8vw,54px);line-height:1.12;margin-bottom:20px}
+h1 em{font-style:italic;color:#f0c97a}
+.hero p{font-size:20px;color:#ecd9df;max-width:560px;margin-bottom:30px}
+.btn{display:inline-block;background:#f0c97a;color:#3a2506;text-decoration:none;font-weight:700;padding:14px 30px;font-size:15.5px}
+.btn:hover{background:#f7d994}
+.hero img{width:100%;height:430px;object-fit:cover;background:#7d4a5b;border:10px solid rgba(255,255,255,.12)}
+section{padding:78px 0}
+.paper{background:var(--paper)}
+.blush{background:var(--blush)}
+.ink{background:var(--ink);color:#dcd2d6}
+.ink h2,.ink h3{color:#fff}
+h2{font-size:clamp(27px,3.3vw,38px);line-height:1.2;color:var(--bur2);margin-bottom:18px}
+h3{font-size:19.5px;color:var(--bur);margin:4px 0 8px}
+.lead{max-width:800px;color:var(--mut);font-size:19.5px;margin-bottom:34px}
+p+p{margin-top:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.duo img{width:100%;height:420px;object-fit:cover;background:#d9ccd0;border-bottom:8px solid var(--gold)}
+.duo.rev img{order:-1}
+.qs{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:2px solid var(--ink);background:var(--paper)}
+.q{padding:26px 20px;border-right:2px solid var(--ink)}
+.q:last-child{border-right:0}
+.q b{display:block;font-size:28px;color:var(--bur);margin-bottom:6px;font-weight:900}
+.q p{font-size:15.6px;color:var(--mut);line-height:1.65}
+.fall{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fl{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--bur);padding:26px}
+.fl p{font-size:16.2px;color:var(--mut);line-height:1.7}
+.fl em{display:block;margin-top:10px;padding-left:12px;border-left:3px solid var(--gold);color:var(--bur2);font-size:15.5px;line-height:1.6}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.gal img{width:100%;height:220px;object-fit:cover;background:#d9ccd0}
+.chk{display:grid;grid-template-columns:repeat(2,1fr);gap:0 44px}
+.cl{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #4a3d43}
+.cl i{flex:0 0 34px;height:34px;background:#f0c97a;color:#3a2506;font:800 15px Arial,sans-serif;font-style:normal;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.cl p{font-size:16.3px;color:#dcd2d6;line-height:1.7;margin:0}
+.rd{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.rb{background:var(--paper);border:1px solid var(--line);padding:28px;border-left:6px solid var(--gold)}
+.rb p{font-size:16.3px;color:var(--mut);line-height:1.72}
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--bur);padding:17px 22px;margin-bottom:13px}
+.faq summary{cursor:pointer;font:700 17px 'Gill Sans','Trebuchet MS',Arial,sans-serif;color:var(--bur2)}
+.faq p{margin-top:11px;color:var(--mut);font-size:16.3px}
+.disc{background:#fff6de;border:1px solid #e8d49a;padding:28px 30px}
+.disc h2{font-size:23px;margin-bottom:10px}
+.disc p{font-size:15.8px;color:#4a4326;line-height:1.7}
+footer{background:#1a1115;color:#b9aab0;padding:46px 0 30px;font-size:15px}
+footer a{color:#f4e6ea;margin-right:20px}
+footer p{margin-top:14px;max-width:900px;line-height:1.6}
+@media(max-width:1000px){.hero .wrap,.duo,.qs,.fall,.gal,.chk,.rd{grid-template-columns:1fr}.hero img,.duo img{height:280px}.duo.rev img{order:0}.q{border-right:0;border-bottom:2px solid var(--ink)}.q:last-child{border-bottom:0}section{padding:54px 0}nav a{margin:0 14px 0 0}.hero .wrap{padding-top:46px;padding-bottom:52px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Know<b>vanta</b></a>
+<nav><a href="#why">Why it matters</a><a href="#sources">Check sources</a><a href="#fallacies">Reasoning traps</a><a href="#reading">Reading</a><a href="#habits">Habits</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="top">
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="kick">Critical Thinking Guide</span>
+<h1>Knowvanta: Learn to Check Sources and <em>Think More Clearly</em></h1>
+<p>We meet more information every day than we can possibly absorb. Knowvanta offers practical tools for asking good questions, weighing evidence, spotting common reasoning mistakes and forming well-considered views.</p>
+<a class="btn" href="#why">Read the Guide</a>
+</div>
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=70" alt="A quiet library with rows of tall bookshelves" width="1000" height="430">
+</div></div>
+
+<section class="paper" id="why"><div class="wrap duo">
+<div>
+<h2>Why Critical Thinking Matters</h2>
+<p>Critical thinking is the habit of examining claims carefully before accepting or sharing them. It does not mean being negative or doubting everything. It means asking sensible questions, looking at evidence and staying open to changing your mind.</p>
+<p>In a world of news feeds, messages and endless opinions, this skill is valuable for students, parents, workers and citizens alike. It helps with school research, everyday decisions and conversations with others, and it makes us less likely to be misled by claims that merely sound convincing.</p>
+<p>Knowvanta presents the basics in plain language. The aim is not to tell you what to think, but to give you reliable ways of working out what is well supported.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=70" alt="A reader studying among library shelves" width="1000" height="420" loading="lazy">
+</div></section>
+
+<section class="blush" id="sources"><div class="wrap">
+<h2>Five Questions to Ask About Any Source</h2>
+<p class="lead">Before relying on an article, post or video, run through these quick checks. You will not always find perfect answers, but asking is already a strong habit.</p>
+<div class="qs">
+<div class="q"><b>Who?</b><p>Who created this, and what are their expertise and possible interests? Is the author or organisation named?</p></div>
+<div class="q"><b>What?</b><p>What is actually being claimed, and what evidence supports it? Are facts, opinions and guesses clearly separated?</p></div>
+<div class="q"><b>When?</b><p>When was it published or updated? Information on fast-changing topics can quickly go out of date.</p></div>
+<div class="q"><b>Why?</b><p>Why was it made: to inform, to persuade, to entertain or to sell? Purpose shapes what is included.</p></div>
+<div class="q"><b>Who else?</b><p>Do other trustworthy sources report the same thing? Independent confirmation adds confidence.</p></div>
+</div></div></section>
+
+<section id="fallacies"><div class="wrap">
+<h2>Common Reasoning Traps</h2>
+<p class="lead">Everyone falls into these now and then. Naming them makes them easier to spot, in others' arguments and in our own thinking.</p>
+<div class="fall">
+<div class="fl"><h3>Confirmation Bias</h3><p>Noticing and remembering information that fits what we already believe, while overlooking what does not.</p><em>Tip: actively look for the strongest evidence against your own view.</em></div>
+<div class="fl"><h3>Correlation and Cause</h3><p>Two things happening together does not prove that one causes the other. A third factor, or coincidence, may explain it.</p><em>Tip: ask what else could explain the link.</em></div>
+<div class="fl"><h3>Appeal to Emotion</h3><p>Using strong feelings such as fear or anger in place of evidence to persuade people.</p><em>Tip: pause when a message makes you feel strongly, and check the facts.</em></div>
+<div class="fl"><h3>Cherry-Picking</h3><p>Showing only the examples or figures that support a point and leaving out the rest.</p><em>Tip: ask what the full picture looks like.</em></div>
+<div class="fl"><h3>False Either-Or</h3><p>Presenting only two options when there are really more, to make one choice seem unavoidable.</p><em>Tip: ask whether there are other possibilities.</em></div>
+<div class="fl"><h3>Appeal to Authority</h3><p>Accepting a claim only because someone famous or important said it, even outside their field.</p><em>Tip: ask whether they are an expert on this exact topic.</em></div>
+</div>
+<div class="gal">
+<img src="https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?auto=format&fit=crop&w=800&q=70" alt="Open books and notes on a wooden table" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=70" alt="A shelf filled with books of many colours" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="Students listening in a lecture room" width="800" height="220" loading="lazy">
+</div></div></section>
+
+<section class="ink" id="reading"><div class="wrap">
+<h2>Reading Carefully and Actively</h2>
+<p class="lead" style="color:#cdbfc5">How you read affects how much you understand and how well you can judge what you read.</p>
+<div class="chk">
+<div class="cl"><i>01</i><p><strong>Preview first.</strong> Skim the title, headings and summary to get the shape of the argument before reading closely.</p></div>
+<div class="cl"><i>02</i><p><strong>Read the whole thing.</strong> Headlines and snippets can mislead. Read beyond them before forming a view or sharing.</p></div>
+<div class="cl"><i>03</i><p><strong>Mark claims and evidence.</strong> Note what is being argued and what supports it. Is the evidence strong, weak or missing?</p></div>
+<div class="cl"><i>04</i><p><strong>Look for the original.</strong> Where possible, follow links back to the primary source, such as a study, report or full quote.</p></div>
+<div class="cl"><i>05</i><p><strong>Check numbers in context.</strong> Ask what the figures are compared with, how they were gathered and how large the sample was.</p></div>
+<div class="cl"><i>06</i><p><strong>Summarise in your words.</strong> If you cannot explain the main point simply, reread or look for clearer sources.</p></div>
+</div></div></section>
+
+<section class="paper" id="habits"><div class="wrap duo rev">
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=70" alt="A long library aisle lined with books" width="1000" height="420" loading="lazy">
+<div>
+<h2>Everyday Habits of Clear Thinkers</h2>
+<div class="rd" style="grid-template-columns:1fr;gap:16px;margin-top:14px">
+<div class="rb"><p><strong>Pause before sharing.</strong> If something seems surprising or shocking, check it before passing it on.</p></div>
+<div class="rb"><p><strong>Be comfortable saying "I'm not sure".</strong> Uncertainty is honest and often the most accurate position.</p></div>
+<div class="rb"><p><strong>Seek different viewpoints.</strong> Reading well-reasoned views you disagree with sharpens your own understanding.</p></div>
+<div class="rb"><p><strong>Update when evidence changes.</strong> Changing your mind in light of better information is a strength, not a weakness.</p></div>
+</div>
+</div></div></section>
+
+<section class="blush" id="faq"><div class="wrap faq">
+<h2 style="text-align:center">Frequently Asked Questions</h2>
+<details><summary>What is Knowvanta?</summary><p>Knowvanta is an informational website offering general guidance on critical thinking and information literacy. It is not a news service, fact-checking organisation or school.</p></details>
+<details><summary>Does critical thinking mean distrusting everything?</summary><p>No. It means giving trust in proportion to the evidence. Reliable sources and well-supported claims deserve confidence, while weak or unclear ones deserve more caution.</p></details>
+<details><summary>How can I tell if a website is trustworthy?</summary><p>Look for named authors, clear sources, contact details, a track record of corrections and a purpose that is open about itself. Compare with other reliable sources.</p></details>
+<details><summary>Are experts always right?</summary><p>No, but expertise matters. Expert views are usually more reliable within their field, especially when many experts broadly agree and the reasoning is open to checking.</p></details>
+<details><summary>Can I teach children critical thinking?</summary><p>Yes. Encourage questions, ask "how do you know?", and model checking information together in an age-appropriate way.</p></details>
+<details><summary>Does Knowvanta sell courses, tools or fact-checking services?</summary><p>No. This page is an educational guide only and does not sell products, courses or services.</p></details>
+</div></section>
+
+<section class="paper"><div class="wrap"><div class="disc" id="disclaimer"><h2>Disclaimer</h2>
+<p>The information on this page is provided for general educational and informational purposes only. Evaluating information involves judgement, and Knowvanta makes no guarantee that following these suggestions will prevent errors or lead to any particular conclusion. Nothing here is professional educational, legal, medical, financial, journalistic or scientific advice, and no position is taken on any political or contested topic. Always consult qualified professionals and official sources for important decisions. Images are used for illustration only. Any third-party names mentioned belong to their respective owners. You use this information at your own discretion and risk. Please also read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p></div></div></section>
+</main>
+<footer><div class="wrap"><strong style="color:#fff;font-size:20px">Knowvanta</strong>
+<p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="#disclaimer">Disclaimer</a></p>
+<p>&copy; 2026 Knowvanta. All rights reserved. This website provides general educational information about critical thinking and does not sell products or services.</p></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Knowvanta – Critical Thinking and Information Literacy","description":"Educational guide to evaluating sources, common reasoning mistakes, careful reading and clear-thinking habits.","inLanguage":"en"}</script>
+</body></html>
